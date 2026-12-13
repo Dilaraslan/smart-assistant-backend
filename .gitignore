@@ -1,0 +1,5 @@
+__pyache__/
+*.pyc 
+venv/
+.venv/
+assistant.db
